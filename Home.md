@@ -1,5 +1,8 @@
 Welcome to the 201810_01_proganation wiki!
 
- Página 1:
-
-Prueba
+ **Equipo**: proganation
+ **Integrantes**:
+   * Iván Arturo Salazar
+   * Juan Sebastian Ramos
+   * Juan Sebastian Palacios
+   * Salomón Heim
